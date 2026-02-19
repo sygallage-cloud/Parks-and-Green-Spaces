@@ -1,0 +1,128 @@
+
+/* CSS files add styling rules to your content */
+
+
+
+body {
+ 
+  font-family: 'Josefin Sans', sans-serif;
+  background-color: #A0522D;
+  overflow:auto;
+  height:1000px;
+    
+}
+
+h1 {
+  font-style: italic;
+  color: #ff0000;
+}
+
+.grid-container { 
+  display: grid; 
+  grid-template-areas:
+    'ph ph ph ph ph'
+    'ln cn cn cn cn'
+    'ln cn cn cn cn'
+    ;
+}
+
+header {
+   
+    grid-area: ph;
+  padding:20px 10px;
+  
+  
+  background-image: url('https://cdn.glitch.global/c60f2f83-cc53-41cf-9696-a01b9cb1e980/Depositphotos_2693490_l-2015.jpg?v=1701819912808');
+  background-attachment: fixed; 
+   
+}
+
+
+footer {
+  position:fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;;
+  background-color: grey;
+  color: white;
+  text-align: center;
+  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+nav { grid-area: ln }
+
+main {}
+  
+  
+  
+  
+
+
+   
+  
+	
+     
+
+
+
+.heading { font-family: 'Roboto Serif', monospace; font-size:x-large;}
+.search { float:right }
+{
+
+ 
+ 
+
+
+logo
+{
+  display: block;
+  margin-right :auto;
+  float-left;
+  
+  max-width 100%;
+}
+  
+
+  
+  
+  
+table {
+  border-spacing: 30px;
+}
+  
+  
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  

@@ -1,0 +1,144 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 2em;
+}
+
+h1 {
+  font-style: italic;
+  color: #373fff;
+}
+
+.grid-container { 
+  display: grid; 
+  grid-template-areas:
+    'ph ph ph ph ph'
+    'ln cn cn cn cn'
+    'ln cn cn cn cn'
+    ;
+}
+
+header {
+  grid-area: ph;
+  padding:20px 10px;
+  background-image: url('https://cdn.glitch.com/5225ec62-05a3-4fd8-bc04-0dbcc46d255d%2Fbike-wash.png?v=1618820584365');
+  background-attachment: fixed;
+}
+
+nav { grid-area: ln }
+
+main { grid-area: cn }
+
+.heading { font-family: 'Roboto Mono', monospace; font-size:x-large; }
+.search { float:right }
+
+
+
+
+  <div class="row">
+           <div class="column">
+            <table border="0">
+            <th colspan="3"> Foods</th>
+                
+              <tr><td>Fries</td><td>&#163 2.75</td><td>
+              <a target="_blank" href="https://cdn.glitch.global/c60f2f83-cc53-41cf-9696-a01b9cb1e980/fries.jpg?v=1702140924050/">
+              <img src="https://cdn.glitch.global/c60f2f83-cc53-41cf-9696-a01b9cb1e980/fries.jpg?v=1702140924050/" width="100" height="100"></a></td></tr>
+              <tr><td>Burgers</td><td>&#163 4.59</td><td>
+              <a target="_blank" href="https://cdn.glitch.global/c60f2f83-cc53-41cf-9696-a01b9cb1e980/burgers.jpg?v=1702149509824/">
+              <img src="https://cdn.glitch.global/c60f2f83-cc53-41cf-9696-a01b9cb1e980/burgers.jpg?v=1702149509824/" width="100" height="100"></a></td></tr>
+              <tr><td>Sandwiches</td><td>&#163 3.75</td><td>
+              <a target="_blank" href="https://cdn.glitch.global/c60f2f83-cc53-41cf-9696-a01b9cb1e980/sandwiches.jpg?v=1702134802858/"> 
+                <img src="https://cdn.glitch.global/c60f2f83-cc53-41cf-9696-a01b9cb1e980/sandwiches.jpg?v=1702134802858/" width="100" height="100"></a></td></tr>
+              <tr><td>Pizza</td><td>&#163 6.50</td><td>
+                 <a target="_blank" href="https://cdn.glitch.global/c60f2f83-cc53-41cf-9696-a01b9cb1e980/pizzas.jpg?v=1702085993931/"> 
+                   <img src="https://cdn.glitch.global/c60f2f83-cc53-41cf-9696-a01b9cb1e980/pizzas.jpg?v=1702085993931/" width="100" height="100"></a></td></tr>
+              <tr><td>Icecream</td><td>&#163 3.90</td><td>
+               <a target="_blank" href="https://cdn.glitch.global/c60f2f83-cc53-41cf-9696-a01b9cb1e980/icecreams.jpg?v=1702134825564/">   
+                 <img src="https://cdn.glitch.global/c60f2f83-cc53-41cf-9696-a01b9cb1e980/icecreams.jpg?v=1702134825564/" width="100" height="100"></a></td></tr>
+          </table>
+             
+            </div>
+            
+        <div class="column">
+    <table border="0">
+     <th colspan="3">Drinks</th>
+        
+               <tr><td>Coffe</td><td>&#163 1.20</td><td>
+               <a target="_blank" href="https://cdn.glitch.global/c60f2f83-cc53-41cf-9696-a01b9cb1e980/cofee.jpg?v=1702134758222/">     
+               <img src="https://cdn.glitch.global/c60f2f83-cc53-41cf-9696-a01b9cb1e980/cofee.jpg?v=1702134758222/" width="100" height="100"></a></td></tr>
+               <tr><td>Hot Chocolate</td><td>&#163 1.95</td><td>
+               <a target="_blank" href="https://cdn.glitch.global/c60f2f83-cc53-41cf-9696-a01b9cb1e980/hotchocolate.jpg?v=1702134791599/">    
+               <img src="https://cdn.glitch.global/c60f2f83-cc53-41cf-9696-a01b9cb1e980/hotchocolate.jpg?v=1702134791599/" width="100" height="100"></a></td></tr>
+               <tr><td>Milk Shake</td><td>&#163 3.75</td><td>
+               <a target="_blank" href="https://cdn.glitch.global/c60f2f83-cc53-41cf-9696-a01b9cb1e980/milkshake.jpg?v=1702134743038/">     
+                 <img src="https://cdn.glitch.global/c60f2f83-cc53-41cf-9696-a01b9cb1e980/milkshake.jpg?v=1702134743038/" width="100" height="100"></a></td></tr>
+               <tr><td>Soft Drinks</td><td>&#163 1.50</td><td>
+               <a target="_blank" href="https://cdn.glitch.global/c60f2f83-cc53-41cf-9696-a01b9cb1e980/softdrinks.jpg?v=1702134726718/">    
+               <img src="https://cdn.glitch.global/c60f2f83-cc53-41cf-9696-a01b9cb1e980/softdrinks.jpg?v=1702134726718/" width="100" height="100"></a></td></tr>
+               <tr><td>Water Bottles</td><td>&#163 0.75</td><td>
+               <a target="_blank" href="https://cdn.glitch.global/c60f2f83-cc53-41cf-9696-a01b9cb1e980/waterbottles.jpg?v=1702149341437/">   
+               <img src="https://cdn.glitch.global/c60f2f83-cc53-41cf-9696-a01b9cb1e980/waterbottles.jpg?v=1702149341437/" width="100" height="100"></a></td></tr>
+          </table> 
+
+
+
+
+style of table
+ img {
+  border-radius: 50%;
+}
+      
+ * {
+  box-sizing: border-box;
+}
+
+.row {
+  margin-left:-5px;
+  margin-right:-5px;
+}
+  
+.column {
+  float: left;
+  width: 50%;
+  padding: 5px;
+}
+
+
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: 100%;
+  border: 5px solid #ddd;
+  background-color: #3cb371;
+}
+
+th, td {
+  text-align: center;
+  font-style:bold;
+  padding: 16px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
